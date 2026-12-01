@@ -16,7 +16,7 @@ const test = base.extend<{ browserErrors: string[] }>({
   ],
 });
 test.beforeEach(async ({ page }) => {
-  await page.goto('./');
+  await page.goto('./?view=pilot');
   await expect(page.getByRole('button', { name: 'Play timeline', exact: true })).toBeEnabled();
 });
 

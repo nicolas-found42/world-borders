@@ -277,9 +277,14 @@ export default function App() {
         <div className="region-tag">
           <span className="tiny-dot" /> NORTH AMERICA <span className="pilot-tag">PILOT</span>
         </div>
-        <button className="sources-button" onClick={() => setPanel('sources')}>
-          Sources & coverage <ArrowUpRight size={14} />
-        </button>
+        <div className="topbar-actions">
+          <a className="sources-button" href={assetUrl('')}>
+            World atlas <ArrowUpRight size={14} />
+          </a>
+          <button className="sources-button" onClick={() => setPanel('sources')}>
+            Sources & coverage <ArrowUpRight size={14} />
+          </button>
+        </div>
       </header>
       <section className="globe-stage" aria-label="Historical globe">
         <div className="space-glow" />

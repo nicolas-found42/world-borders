@@ -23,7 +23,10 @@ interface Props {
   borders: boolean;
   onHover: (name: string | null) => void;
   onReady: () => void;
+  /** Camera used on first load and on reset; defaults to the North America pilot view. */
+  home?: { lat: number; lng: number; altitude?: number };
 }
+const PILOT_HOME = { lat: 35, lng: -103 };
 export default function GlobeView({
   territories,
   land,
@@ -32,6 +35,7 @@ export default function GlobeView({
   borders,
   onHover,
   onReady,
+  home = PILOT_HOME,
 }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const globe = useRef<GlobeMethods | undefined>(undefined);
@@ -81,11 +85,15 @@ export default function GlobeView({
       controls.update();
       controls.enableDamping = true;
       globe.current.pointOfView(
-        { lat: 35, lng: -103, altitude: size.width < 700 ? 2.65 : 2.15 },
+        {
+          lat: home.lat,
+          lng: home.lng,
+          altitude: home.altitude ?? (size.width < 700 ? 2.65 : 2.15),
+        },
         850,
       );
     }
-  }, [ready, resetToken, size.width]);
+  }, [ready, resetToken, size.width, home.lat, home.lng, home.altitude]);
   const initialize = useCallback(() => {
     const g = globe.current;
     if (!g) return;

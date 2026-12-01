@@ -130,6 +130,11 @@ button:focus:not(:focus-visible) {
   color: #7e8b9b;
   margin-left: 4px;
 }
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
 .sources-button {
   display: flex;
   align-items: center;
@@ -1150,4 +1155,8 @@ button:focus:not(:focus-visible) {
   .spin {
     animation: none;
   }
+}
+
+.timeline-playhead > span {
+  white-space: nowrap;
 }

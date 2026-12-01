@@ -11,6 +11,7 @@
     "test": "node --test tests/*.test.mjs",
     "test:e2e": "playwright test",
     "data:build": "node scripts/build-data.mjs",
+    "atlas:build": "node --max-old-space-size=6000 scripts/build-atlas.mjs",
     "lint": "eslint . --max-warnings 0",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
