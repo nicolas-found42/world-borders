@@ -36,6 +36,17 @@ used to develop the specification, including failures and unresolved judgments.
 - The camera stays under your control during playback.
 - Sources and coverage opens the exact coverage and attribution details.
 
+## World atlas
+
+The default view is a world atlas for 3400 BCE – 2026 CE built from the
+[Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria) scholarly dataset (CC BY 4.0).
+Every year in that span draws at least one polity; early years cover little of the world, and most years are
+carried forward from the nearest source frame rather than drawn for that year (the status line says which).
+Borders are claims of territorial extent, not effective control. See
+[DATA_SOURCES.md](DATA_SOURCES.md) and [ADR 0003](docs/adr/0003-world-atlas-scholarly-reconstruction.md).
+Open `?view=pilot` for the reviewed North America pilot described below, and `?year=-500` to deep-link a year
+(negative is BCE). Rebuild the atlas data with `npm run atlas:build`.
+
 ## Historical coverage
 
 The timeline runs from 1776 to 2026, but the pilot contains **1880, 1938, 1949 (partial Canada), 1960, and 2010** snapshots. Unsupported years intentionally show

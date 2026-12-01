@@ -93,3 +93,32 @@ event does not validate polygon coordinates. The Declaration supplies no 1776
 polygons; neither 1715 nor 1783 is backcast to fill the gap.
 
 The Canada 1949 curator record binds both raw input and the proposed publication scope by SHA-256. Changing time, representation, coverage, limitations, evidence or transformation requires renewed review even when upstream geometry is unchanged.
+
+## Seshat Cliopatria (world atlas, 3400 BCE – 2024 CE)
+
+- Dataset: [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria), Seshat Global History
+  Databank; Bennett et al., “Cliopatria: a geospatial database of world-wide political entities from
+  3400BCE to 2024CE”, _Scientific Data_ (2025), [doi:10.1038/s41597-025-04516-9](https://doi.org/10.1038/s41597-025-04516-9).
+- License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (`LICENSE.md` in the dataset repository).
+  The data stays CC BY 4.0 as separate files under `public/data/atlas/`; it is an aggregate with, not part of,
+  the GPL-3.0 application code. This application is not endorsed by the dataset authors.
+- Input: `cliopatria.geojson` v0.2.2, SHA-256 `b099e8dd…d9` (full hash in `public/data/atlas-index.json`).
+- Provenance: polygons were redrawn by hand from printed historical atlases and regional sources (about 210
+  references listed in the paper) and reviewed by Seshat historians. No proprietary or non-commercial upstream
+  was found, but the paper makes no copyright statement about the atlases; this residual risk is accepted by the
+  owner and recorded here.
+- Modifications (indicated as CC BY 4.0 requires): Douglas–Peucker simplification with a tolerance of
+  0.015–0.12° scaled to ring size (median area change 0.07–1.6% by polity size), coordinates rounded to two
+  decimals, umbrella aggregates and relation rows omitted, polities regrouped into era shards. Reproduce with
+  `npm run atlas:build`.
+- What the rows are: one hand-drawn frame per source map (508 frame years), which the dataset carries forward to
+  the year before the next frame (median 8 years, up to 977). Most years are therefore carried, not drawn. Early
+  years have few polities and cover only part of the world; later years cover most land. Territory is a claim of
+  extent, not effective control, and the source encodes no uncertainty or disputes.
+- Conflicts: umbrella rows (named in parentheses, with `Components`) and RELATION rows (alliances, nominal
+  subjection) are not drawn, because their members are. Remaining overlaps paint largest first.
+- Known disagreements with the reviewed pilot (see `docs/adr/0003-world-atlas-scholarly-reconstruction.md`):
+  Cliopatria has no Canada row in 1880 (67% of the NRCan 1880 Canada polygon is unassigned) and shows all of
+  1949 as Canada including Newfoundland; Philadelphia is in no polity in 1775; Florida is Spanish through 1821.
+- Years outside the source: 3500–3401 BCE (before the earliest writing, c. 3350–3200 BCE) are not covered; the
+  timeline starts at 3400 BCE. 2025–2026 reuse the 2024 frame and are labelled as such.
