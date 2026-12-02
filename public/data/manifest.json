@@ -12,7 +12,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1880.geojson",
-          "sha256": "4751e30d881d60d31479f5d016ff4d9c1df47e9bb18efaa3a5086601f68f76dc"
+          "sha256": "aa3ed0aff5b15c15e4766723453ff990fa92e59e30f7e4546e1e9dc08f920b45"
         },
         {
           "url": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/territorial_evolution_en/MapServer/8/query?where=START_TIME%3D1880&outFields=PROV_NAME,START_TIME,Period_Group&outSR=4326&maxAllowableOffset=0.03&f=geojson",
@@ -28,7 +28,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1938.geojson",
-          "sha256": "f2565926fed1b197227b7fe126934a43ed75b8fce007e38be72a7d21a415d813"
+          "sha256": "89cb863333cada55264e2963d0075d5fc6bc4569a2b0964f05d6b978f5fce519"
         }
       ],
       "coverage": "snapshot-year-only"
@@ -52,7 +52,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1960.geojson",
-          "sha256": "6067386755f8fc120a4fca44f198952a18da89cd062aa8013d5a0d08cbad8988"
+          "sha256": "c8f5ce1a919833f447e288e6275d7e772557d8b4e8478aa6cfa35b1a04f95d4d"
         }
       ],
       "coverage": "snapshot-year-only"
@@ -64,7 +64,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_2010.geojson",
-          "sha256": "d18dcbe41df5e68ec174e5f3887578142bf70fba72f56e204c9de5a8571ae0f4"
+          "sha256": "d8d61fefa4a507e3a3a281781f1dd9dffc19f3d0a3530f7aae6f010934052eba"
         }
       ],
       "coverage": "snapshot-year-only"
@@ -184,7 +184,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1880.geojson",
-          "sha256": "4751e30d881d60d31479f5d016ff4d9c1df47e9bb18efaa3a5086601f68f76dc"
+          "sha256": "aa3ed0aff5b15c15e4766723453ff990fa92e59e30f7e4546e1e9dc08f920b45"
         },
         {
           "url": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/territorial_evolution_en/MapServer/8/query?where=START_TIME%3D1880&outFields=PROV_NAME,START_TIME,Period_Group&outSR=4326&maxAllowableOffset=0.03&f=geojson",
@@ -226,7 +226,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1880.geojson",
-          "sha256": "4751e30d881d60d31479f5d016ff4d9c1df47e9bb18efaa3a5086601f68f76dc"
+          "sha256": "aa3ed0aff5b15c15e4766723453ff990fa92e59e30f7e4546e1e9dc08f920b45"
         },
         {
           "url": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/territorial_evolution_en/MapServer/8/query?where=START_TIME%3D1880&outFields=PROV_NAME,START_TIME,Period_Group&outSR=4326&maxAllowableOffset=0.03&f=geojson",
@@ -268,7 +268,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1880.geojson",
-          "sha256": "4751e30d881d60d31479f5d016ff4d9c1df47e9bb18efaa3a5086601f68f76dc"
+          "sha256": "aa3ed0aff5b15c15e4766723453ff990fa92e59e30f7e4546e1e9dc08f920b45"
         },
         {
           "url": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/territorial_evolution_en/MapServer/8/query?where=START_TIME%3D1880&outFields=PROV_NAME,START_TIME,Period_Group&outSR=4326&maxAllowableOffset=0.03&f=geojson",
@@ -310,7 +310,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1880.geojson",
-          "sha256": "4751e30d881d60d31479f5d016ff4d9c1df47e9bb18efaa3a5086601f68f76dc"
+          "sha256": "aa3ed0aff5b15c15e4766723453ff990fa92e59e30f7e4546e1e9dc08f920b45"
         },
         {
           "url": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/territorial_evolution_en/MapServer/8/query?where=START_TIME%3D1880&outFields=PROV_NAME,START_TIME,Period_Group&outSR=4326&maxAllowableOffset=0.03&f=geojson",
@@ -352,7 +352,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1880.geojson",
-          "sha256": "4751e30d881d60d31479f5d016ff4d9c1df47e9bb18efaa3a5086601f68f76dc"
+          "sha256": "aa3ed0aff5b15c15e4766723453ff990fa92e59e30f7e4546e1e9dc08f920b45"
         },
         {
           "url": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/territorial_evolution_en/MapServer/8/query?where=START_TIME%3D1880&outFields=PROV_NAME,START_TIME,Period_Group&outSR=4326&maxAllowableOffset=0.03&f=geojson",
@@ -394,7 +394,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1938.geojson",
-          "sha256": "f2565926fed1b197227b7fe126934a43ed75b8fce007e38be72a7d21a415d813"
+          "sha256": "89cb863333cada55264e2963d0075d5fc6bc4569a2b0964f05d6b978f5fce519"
         }
       ],
       "regions": [
@@ -432,7 +432,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1938.geojson",
-          "sha256": "f2565926fed1b197227b7fe126934a43ed75b8fce007e38be72a7d21a415d813"
+          "sha256": "89cb863333cada55264e2963d0075d5fc6bc4569a2b0964f05d6b978f5fce519"
         }
       ],
       "regions": [
@@ -470,7 +470,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1938.geojson",
-          "sha256": "f2565926fed1b197227b7fe126934a43ed75b8fce007e38be72a7d21a415d813"
+          "sha256": "89cb863333cada55264e2963d0075d5fc6bc4569a2b0964f05d6b978f5fce519"
         }
       ],
       "regions": [
@@ -508,7 +508,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1938.geojson",
-          "sha256": "f2565926fed1b197227b7fe126934a43ed75b8fce007e38be72a7d21a415d813"
+          "sha256": "89cb863333cada55264e2963d0075d5fc6bc4569a2b0964f05d6b978f5fce519"
         }
       ],
       "regions": [
@@ -546,7 +546,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1960.geojson",
-          "sha256": "6067386755f8fc120a4fca44f198952a18da89cd062aa8013d5a0d08cbad8988"
+          "sha256": "c8f5ce1a919833f447e288e6275d7e772557d8b4e8478aa6cfa35b1a04f95d4d"
         }
       ],
       "regions": [
@@ -584,7 +584,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1960.geojson",
-          "sha256": "6067386755f8fc120a4fca44f198952a18da89cd062aa8013d5a0d08cbad8988"
+          "sha256": "c8f5ce1a919833f447e288e6275d7e772557d8b4e8478aa6cfa35b1a04f95d4d"
         }
       ],
       "regions": [
@@ -622,7 +622,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1960.geojson",
-          "sha256": "6067386755f8fc120a4fca44f198952a18da89cd062aa8013d5a0d08cbad8988"
+          "sha256": "c8f5ce1a919833f447e288e6275d7e772557d8b4e8478aa6cfa35b1a04f95d4d"
         }
       ],
       "regions": [
@@ -660,7 +660,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_2010.geojson",
-          "sha256": "d18dcbe41df5e68ec174e5f3887578142bf70fba72f56e204c9de5a8571ae0f4"
+          "sha256": "d8d61fefa4a507e3a3a281781f1dd9dffc19f3d0a3530f7aae6f010934052eba"
         }
       ],
       "regions": [
@@ -698,7 +698,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_2010.geojson",
-          "sha256": "d18dcbe41df5e68ec174e5f3887578142bf70fba72f56e204c9de5a8571ae0f4"
+          "sha256": "d8d61fefa4a507e3a3a281781f1dd9dffc19f3d0a3530f7aae6f010934052eba"
         }
       ],
       "regions": [
@@ -736,7 +736,7 @@
       "inputs": [
         {
           "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_2010.geojson",
-          "sha256": "d18dcbe41df5e68ec174e5f3887578142bf70fba72f56e204c9de5a8571ae0f4"
+          "sha256": "d8d61fefa4a507e3a3a281781f1dd9dffc19f3d0a3530f7aae6f010934052eba"
         }
       ],
       "regions": [
@@ -865,13 +865,13 @@
       ]
     }
   ],
-  "revision": "1cfbbed2dbdc5ad60613da74c4a274eb003ababc11813bd21389204264048e0b",
+  "revision": "ae788e000102338c6ab2b77344a1ab07083a4bb747ece56a0f5c91bc3f2d7964",
   "assetDigests": {
-    "snapshot-1880.geojson": "55513b2ec2be8dd012a5e603236337f4c9d952a29471bf4559254ddb3d0f8eec",
-    "snapshot-1938.geojson": "a97572cd81a5f6239c6adfc075cfc2317f727e1738776128a6e1c9f6557efbe6",
+    "snapshot-1880.geojson": "f5f8b8c65114156ca1c166208054ee440ecd308463295cb9bcbb60b10768832f",
+    "snapshot-1938.geojson": "c0f898bd9ed70b25b32fc087915c93beee737e0c067a69385ddb1c8e86f86575",
     "snapshot-1949.geojson": "c0b406d8328d53c0fdebf54a0811c6a3d01ebed9b9d98a50bda9dad9852ec4ac",
-    "snapshot-1960.geojson": "b20f2460c164262a2ed8ac5eba55784ae4d162da1836bc8a91da10232f54286e",
-    "snapshot-2010.geojson": "029754b4e66bd857a677a681c80be127670558f0bdee3681be1756ec243f8b33",
+    "snapshot-1960.geojson": "d99966b510f949126c807253b5cb4283a754217c986296881e2544cefed1c5b7",
+    "snapshot-2010.geojson": "4c7522d57cc948503d88f16aa4d2b64b79c142e2174eb11820f2eb382b5ab380",
     "land.geojson": "74e32d31a1f9531a8531d9f5d7bf1b29c4ec94f87a006639e998e01be14f9156"
   }
 }
